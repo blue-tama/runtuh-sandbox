@@ -1,8 +1,8 @@
 # RUNTUH! — Bengkel Fisika Nusantara
 
-![make.fun](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)
-![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/blue-tama/runtuh-sandbox/rank.svg)
-![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/blue-tama/runtuh-sandbox/reward.svg)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/blue-tama/runtuh-sandbox/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/blue-tama/runtuh-sandbox/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 Bounty: https://make.fun/bounty/best-physics-sandbox-game-20261129-0300
 
