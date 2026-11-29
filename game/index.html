@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RUNTUH! — game fisika sandbox orisinal: bangun jembatan dan menara, tekan Spasi, lihat apakah ia bertahan atau runtuh.">
+<title>RUNTUH! — Bengkel Fisika Nusantara</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>🏗️ RUNTUH! <span>Bengkel Fisika Nusantara</span></h1>
+    <p class="tagline">Bangun jembatan, menara &amp; mesin — tekan Spasi, lihat apakah ia bertahan… atau runtuh!</p>
+  </header>
+
+  <div id="toolbar" aria-label="Peralatan bangun"></div>
+
+  <div id="controls">
+    <button id="btn-play">▶ Main (Spasi)</button>
+    <button id="btn-undo">↩ Urungkan (U)</button>
+    <button id="btn-clear">🧹 Bersihkan</button>
+    <button id="btn-gravity">Gravitasi: Bumi 🌍 (G)</button>
+    <button id="btn-wind">Angin: Mati (W)</button>
+    <button id="btn-sound">🔊 Suara: Nyala</button>
+    <button id="btn-reset">🔄 Ulang Tantangan</button>
+  </div>
+
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="result" class="result"></div>
+  </div>
+
+  <div id="status" aria-live="polite"></div>
+
+  <section id="challenges" aria-label="Tantangan"></section>
+
+  <footer>
+    <p><b>Cara main:</b> pilih alat (tombol 1–7) → klik-seret di kanvas untuk balok &amp; tali, klik untuk bagian lain → <b>Spasi</b> untuk Main/Jeda → <b>R</b> putar papan, <b>U</b> urungkan, <b>G</b> gravitasi, <b>W</b> angin, klik kanan untuk hapus. Balok kayu bisa <i>putus</i> kalau bebannya terlalu berat — segitiga itu kuncinya!</p>
+    <p class="credit">RUNTUH! — game fisika orisinal karya blue-tama. Semua gambar &amp; bunyi dibuat dengan kode; tanpa aset dari luar.</p>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

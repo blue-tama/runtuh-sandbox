@@ -1,0 +1,74 @@
+/* style.css — tampilan RUNTUH!: hangat, kayu, dan jelas di screenshot. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #2b2118;
+  color: #f5ead6;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#app { max-width: 1320px; margin: 0 auto; padding: 12px 16px 24px; }
+header h1 { margin: 4px 0 2px; font-size: 30px; letter-spacing: 1px; }
+header h1 span { font-size: 18px; color: #ffcf6e; font-weight: 600; }
+.tagline { margin: 0 0 10px; color: #d8c9a8; font-size: 14px; }
+
+#toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.tool {
+  background: #4a3a26; color: #ffe9b8; border: 2px solid #6b5636;
+  border-radius: 10px; padding: 9px 13px; font-size: 15px; font-weight: 700;
+  cursor: pointer;
+}
+.tool:hover { background: #5d4a30; }
+.tool.active { background: #e8a33d; color: #2b2118; border-color: #ffd98a; }
+
+#controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+#controls button {
+  background: #33506e; color: #eaf3ff; border: 2px solid #4a6d94;
+  border-radius: 10px; padding: 8px 12px; font-size: 14px; font-weight: 700;
+  cursor: pointer;
+}
+#controls button:hover { background: #3d5f82; }
+#btn-play { background: #2e7d32; border-color: #4caf50; }
+#btn-play:hover { background: #359039; }
+
+#stage { position: relative; }
+canvas#game {
+  display: block; width: 100%; height: auto;
+  border: 4px solid #6b5636; border-radius: 12px;
+  background: #8ec9ee; cursor: crosshair;
+}
+#result {
+  position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%);
+  max-width: 640px; text-align: center; padding: 12px 18px; border-radius: 12px;
+  font-size: 17px; line-height: 1.45; display: none;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.45);
+}
+#result.show { display: block; }
+#result.success { background: rgba(46,125,50,0.94); color: #fff; }
+#result.fail { background: rgba(150,40,40,0.94); color: #fff; }
+#result small { font-size: 13px; opacity: 0.9; }
+
+#status {
+  margin: 10px 0; padding: 10px 14px; background: #3a2f22;
+  border: 1px solid #6b5636; border-radius: 10px; font-size: 15px;
+}
+#status b { color: #ffcf6e; }
+
+#challenges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.challenge {
+  text-align: left; background: #41321f; color: #f5ead6;
+  border: 2px solid #6b5636; border-radius: 12px; padding: 12px 14px;
+  cursor: pointer; font-family: inherit;
+}
+.challenge b { display: block; font-size: 17px; color: #ffcf6e; margin-bottom: 4px; }
+.challenge span { display: block; font-size: 14px; line-height: 1.4; }
+.challenge em { display: block; font-size: 12.5px; color: #cbb98d; margin-top: 6px; font-style: normal; }
+.challenge i { display: block; font-size: 13.5px; margin-top: 8px; font-style: normal; font-weight: 700; }
+.challenge:hover { border-color: #e8a33d; }
+.challenge.active { border-color: #e8a33d; background: #54401f; box-shadow: 0 0 0 2px rgba(232,163,61,0.4); }
+.challenge.done { border-color: #4caf50; background: #2f4a26; }
+.challenge.done i { color: #9be29b; }
+.challenge.fail i { color: #ff9d9d; }
+
+footer p { font-size: 13.5px; line-height: 1.55; color: #d8c9a8; margin: 10px 0 0; }
+footer .credit { color: #a8977a; font-size: 12.5px; }
+@media (max-width: 800px) { #challenges { grid-template-columns: 1fr; } }
